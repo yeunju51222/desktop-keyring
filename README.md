@@ -72,3 +72,30 @@
   - `🔊 충돌음 상세 로그: ON/OFF`: 물리 충돌 효과음 디버그 로그 전환
   - `🔄 위젯 외형/키링 DB 다시 불러오기`: 위젯 커스텀 외형 및 키링 카탈로그 DB 다시 불러오기
   - `🗑 전체 데이터 초기화 (최초 설치 상태)`: 확인 창 승인 후 코인·인벤토리·쓰레기·설정 등 모든 진행 데이터를 최초 설치 상태로 초기화
+
+---
+
+### 저작권 및 외부 에셋 이용 안내
+
+본 프로젝트는 대학 수업의 기말 과제를 목적으로 제작된 비영리 학생 프로젝트입니다.
+
+프로젝트의 시스템 및 기능 구현을 중심으로 개발하였으며, 일부 3D 모델은 AI 생성 도구를 활용하여 제작하거나 외부 제작자의 에셋을 사용하였습니다.
+
+프로젝트에 등장하는 포켓몬(Pokémon), 먼작귀(Chiikawa) 등의 캐릭터 및 관련 지식재산권은 각 권리자에게 귀속되며, 외부 에셋의 저작권 또한 해당 제작자에게 귀속됩니다.
+
+본 프로젝트는 공식 제품이 아니며, 해당 IP의 권리자와 제휴 관계가 없습니다. 상업적 목적이나 수익 창출을 목적으로 제작되지 않았습니다.
+
+저작권과 관련된 문제가 확인될 경우 해당 콘텐츠를 수정하거나 삭제하겠습니다.
+
+### 외부 3D 에셋 출처 (Credits)
+
+- **돌 트레이**: [Organic Ceramic Tray](https://skfb.ly/pKCAG) by [Santiago Adrio](https://sketchfab.com/santiagoadrionieto98) — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- **타공판**: [IKEA Pegboard](https://skfb.ly/oWwNL) by [jowilam](https://sketchfab.com/jowilam) — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- **돼지 저금통**: [Piggy Bank Glass](https://skfb.ly/6UJAV) by [tomgeurts](https://sketchfab.com/tomgeurts) — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- **가챠 머신**: [Gachapon Machine](https://skfb.ly/otKLB) by [Stephanie V](https://sketchfab.com/Booftus) — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- **쓰레기통**: [Office Cubical Trash Bin](https://skfb.ly/onMzF) by [gongarth](https://sketchfab.com/gongarth) — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- **먼작귀 캐릭터**: [chiikawa and friends](https://skfb.ly/ptZCv) by [Nini](https://sketchfab.com/doniisw) — [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
+- **몬스터볼**: [Pokemon Basic Pokeball](https://skfb.ly/6SpFE) by [JMGameDev](https://sketchfab.com/JMGameDev) — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- **이브이**: [Eevee Pokemon](https://skfb.ly/oo6xP) by [selgrayshade](https://sketchfab.com/selgrayshade) — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- **팽도리**: [ナエトル　ヒコザル　ポッチャマ　Turtwig　Chimchar　Piplup](https://skfb.ly/oPWBC) by [JUN汁ｗ](https://sketchfab.com/junjiruw) — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- **엘풍**: [Whimsicott (Pokemon)](https://skfb.ly/6WzTF) by [CoryRichards](https://sketchfab.com/CoryRichards) — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
